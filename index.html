@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scott Grant Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+  <div class="app-container">
+    <aside class="sidebar">
+      <div class="profile">
+        <div class="avatar">
+          <img src="./images/profile.png" alt="Scott">
+        </div>
+        <h3>Scott Grant</h3>
+      </div>
+
+      <nav>
+        <ul id="nav-list">
+          <!-- Меню  статичне з JS логікою активності -->
+          <li class="nav-item" onclick="setActive(this)">
+            <span class="icon">🏠</span> Home
+          </li>
+          <li class="nav-item active" onclick="setActive(this)">
+            <span class="active-bar"></span>
+            <span class="icon">📄</span> Deposits
+          </li>
+          <li class="nav-item" onclick="setActive(this)">
+            <span class="icon">🏷️</span> Offers
+          </li>
+          <li class="nav-item" onclick="setActive(this)">
+            <span class="icon">💳</span> Payments
+          </li>
+          <li class="nav-item" onclick="setActive(this)">
+            <span class="icon">⚙️</span> Settings
+          </li>
+        </ul>
+      </nav>
+
+      <div class="sidebar-footer">
+        <label class="switch">
+          <input type="checkbox">
+          <span class="slider round"></span>
+        </label>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="top-header">
+        <div class="header-icons">
+          <span class="mail-icon">✉️</span>
+          <img src="./images/profile.png" alt="profile" class="mini-avatar">
+        </div>
+      </header>
+
+      <div class="content-wrapper">
+        <button class="fab-add">+</button>
+
+        <!-- SECTION 1: Active Deposits -->
+        <section class="deposit-section">
+          <div class="section-header">
+            <h2>Active Deposits</h2>
+            <span class="badge">2</span>
+          </div>
+
+          <div class="table">
+            <div class="table-header">
+              <div class="col">PROPERTY</div>
+              <div class="col">MOVE IN DATE</div>
+              <div class="col">RENT</div>
+              <div class="col">DEPOSIT</div>
+              <div class="col">STATUS</div>
+            </div>
+
+            <!-- Сюди JS вставить дані -->
+            <div id="active-deposits-list"></div>
+          </div>
+
+          <div class="section-footer">
+            <button class="view-all-btn">All Active Deposits</button>
+          </div>
+        </section>
+
+        <!-- SECTION 2: Closed Deposits -->
+        <section class="deposit-section">
+          <div class="section-header">
+            <h2>Closed Deposits</h2>
+            <span class="badge">8</span>
+          </div>
+
+          <div class="table">
+            <div class="table-header">
+              <div class="col">PROPERTY</div>
+              <div class="col">MOVE IN DATE</div>
+              <div class="col">RENT</div>
+              <div class="col">DEPOSIT</div>
+              <div class="col">STATUS</div>
+            </div>
+
+            <!-- Сюди JS вставить дані -->
+            <div id="closed-deposits-list"></div>
+          </div>
+
+          <div class="section-footer">
+            <button class="view-all-btn">All Closed Deposits</button>
+          </div>
+        </section>
+
+      </div>
+    </main>
+  </div>
+
+</body>
+
+</html>
